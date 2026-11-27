@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Naghul%20Pranav%20K%20R&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20%7C%20AI%2FML%20%7C%20Cloud%20%7C%20Research&descAlignY=55&descSize=18" width="100%"/>
 
 <!-- TYPING ANIMATION -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5C4&center=true&vCenter=true&random=false&width=700&lines=B.Tech+CSE+%40+SRMIST+%7C+CGPA%3A+8.64;Full+Stack+Developer+%26+AI%2FML+Engineer;Published+Researcher+%7C+4%2B+Papers;Oracle+%7C+Red+Hat+%7C+Google+Cloud+Certified;Building+the+future%2C+one+commit+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F5C4&center=true&vCenter=true&random=false&width=700&lines=B.Tech+CSE+%40+SRMIST+%7C+CGPA%3A+8.7;Full+Stack+Developer+%26+AI%2FML+Engineer;Published+Researcher+%7C+4%2B+Papers;Oracle+%7C+Red+Hat+%7C+Google+Cloud+Certified;Building+the+future%2C+one+commit+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <!-- PROFILE VIEWS & SOCIAL BADGES -->
 <p align="center">
