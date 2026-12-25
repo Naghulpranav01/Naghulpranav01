@@ -16,11 +16,13 @@
 </div>
 
 <img src="./terminal.svg" width="100%" alt="Terminal intro"/>
+
 ## 👨‍💻 About
 
 Final-year CSE student at **SRM Institute of Science and Technology** (2023–2027, CGPA **8.7/10**). I build and ship AI, full-stack and DevOps systems. **RHCSA certified.**
 
 <img src="./stack.svg" width="100%" alt="3D tech stack"/>
+
 ## ⚡ Tech Arsenal
 
 <div align="center">
@@ -36,6 +38,7 @@ Final-year CSE student at **SRM Institute of Science and Technology** (2023–20
 </div>
 
 <img src="./helix.svg" width="100%" alt="Rotating helix"/>
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
@@ -112,6 +115,7 @@ ID: `8830c515-77f2-442d-b80b-656bd56ebf78`
 - **4th Place**, Drestein 25, Saveetha Engineering College
 
 <img src="./globe.svg" width="100%" alt="Rotating globe"/>
+
 ## 🌍 Languages
 
 English (Professional) · Tamil (Native) · Hindi (Fundamental) · Korean (Fundamental)
