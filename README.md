@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Naghul Pranav K R: AI, Full-Stack and DevOps"/>
+<img src="./hero.svg" width="100%" alt="Naghul Pranav K R: AI, Full-Stack and DevOps"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naghul-pranav-k-r/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:naghul695@gmail.com)
